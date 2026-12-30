@@ -5,9 +5,9 @@
 AtliQ Hardware was one of the fastest-growing companies in the electronics domain. However, they faced severe losses in Latin America. That is where they decided they needed to onboard a data analytics team. This project demonstrates how I, as a data analyst, built an end-to-end BI solution to this problem, providing actionable insights across finance, sales, marketing, supply chain, and executive reporting.
 
 ## 🔗 Links
-* **Live Dashboards** – [https://me-l.co/d19x3dk3](https://me-l.co/d19x3dk3)
+* **Live Dashboards** – [https://lnkd.in/dpR5Rszm]
 * **Video Presentation** – [https://youtu.be/mk0tbQWRTrY](https://youtu.be/mk0tbQWRTrY)
-* **LinkedIn Post** – *(Add your LinkedIn post link here)*
+* **LinkedIn Post** – [https://lnkd.in/p/d3br2tg2]
 
 ---
 
